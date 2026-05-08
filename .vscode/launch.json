@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "GameStore.Api (.NET 9 explicit)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build GameStore.Api",
+            "program": "${workspaceFolder}/GameStore.Api/bin/Debug/net9.0/GameStore.Api.dll",
+            "cwd": "${workspaceFolder}/GameStore.Api",
+            "stopAtEntry": false,
+            "console": "integratedTerminal",
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "DOTNET_ROOT": "/opt/homebrew/Cellar/dotnet/9.0.0/libexec",
+                "PATH": "/opt/homebrew/bin:${env:PATH}"
+            },
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            }
+        }
+    ]
+}

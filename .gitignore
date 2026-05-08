@@ -1,0 +1,6 @@
+bin
+obj
+*.cache
+.cache
+/Debug
+GameStore.Api/obj/Debug/net9.0/GameStore.Api.AssemblyInfoInputs.cache
