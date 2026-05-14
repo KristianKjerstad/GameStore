@@ -7,8 +7,8 @@ public record CreateGameDto(
     [property: StringLength(50, MinimumLength = 1)]
     string Name,
     [property: Required]
-    [property: StringLength(50, MinimumLength = 1)]
-    string Genre,
+    [property: Range(1, 999)]
+    int GenreId,
     [property: Required]
     [property: Range(0, 999)]
     decimal Price,

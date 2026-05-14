@@ -2,7 +2,7 @@
 
 GET http://localhost:5226/games
 ### 
-GET http://localhost:5226/games/3
+GET http://localhost:5226/games/5
 
 ###
 GET http://localhost:5226/games/3333
@@ -13,8 +13,8 @@ Content-Type: application/json
 
 {
     "name": "test",
-    "genre": "Adventure",
-    "price": 439.99, 
+    "genreId": 1,
+    "price": 39.99, 
     "releaseDate": "2024-06-01"
 }
 
@@ -25,10 +25,10 @@ Content-Type: application/json
 
 {
     "name": "Updated Game",
-    "genre": "Action",
+    "genreId": 2,
     "price": 59.99,
     "releaseDate": "2024-07-01"
 }
 
 ###
-DELETE http://localhost:5226/games/2
+DELETE http://localhost:5226/games/12
