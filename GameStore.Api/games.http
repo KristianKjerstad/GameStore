@@ -32,3 +32,8 @@ Content-Type: application/json
 
 ###
 DELETE http://localhost:5226/games/12
+
+
+
+###
+GET http://localhost:5226/genres
