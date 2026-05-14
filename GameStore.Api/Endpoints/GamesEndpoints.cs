@@ -25,7 +25,6 @@ public static class GamesEndpoints
         {
             var game = games.Find(game => game.Id == id);
             return game is null ? Results.NotFound() : Results.Ok(game);
-
         }
          );
         

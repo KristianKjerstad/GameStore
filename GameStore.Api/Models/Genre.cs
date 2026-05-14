@@ -1,5 +1,4 @@
-namespace GameStore.Api.Genre;
-
+namespace GameStore.Api.Models;
 
 public class Genre
 {

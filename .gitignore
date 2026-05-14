@@ -4,3 +4,6 @@ obj
 .cache
 /Debug
 GameStore.Api/obj/Debug/net9.0/GameStore.Api.AssemblyInfoInputs.cache
+*.db
+*.db-shm
+*.db-wal

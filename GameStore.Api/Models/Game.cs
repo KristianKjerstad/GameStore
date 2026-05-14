@@ -1,5 +1,4 @@
 namespace GameStore.Api.Models;
-using GameStore.Api.Genre;
 
 public class Game
 {
